@@ -8,9 +8,10 @@
 :root {
   --bg: #faf9f7;
   --text: #1a1a1a;
-  --muted: #777;
+  --muted: #6b6b6b;
   --accent: #2a2a2a;
   --line: #e0ddd8;
+  --link-line: #948c81;
   --hover: #0040ff;
 }
 
@@ -412,7 +413,7 @@ section:has(> .page-title:only-child) {
 .prose h3 a {
   color: inherit;
   text-decoration: none;
-  border-bottom: 1px solid var(--line);
+  border-bottom: 1px solid var(--line-line);
   transition: color 0.2s, border-color 0.2s;
 }
 
