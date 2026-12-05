@@ -16,7 +16,7 @@
        NAV — shared across all pages.
        Keep this block identical on every page except for
        which link carries aria-current="page", and the
-       index.html prefix on the anchor links.
+       index.html prefix on the #contact anchor.
   ═══════════════════════════════════════ -->
   <nav>
     <div class="container">
@@ -25,7 +25,7 @@
         <li><a href="research.html">Research</a></li>
         <li><a href="projects.html">Projects</a></li>
         <li><a href="teaching.html">Teaching</a></li>
-        <li><a href="#certifications">Certifications/Awards</a></li>
+        <li><a href="certifications.html">Certifications/Awards</a></li>
         <li><a href="#contact">Contact</a></li>
       </ul>
     </div>
@@ -98,8 +98,9 @@
           <li>
             <span class="year">2026</span>
             <span class="event">
-              <a href="r-Almost-Primes.pdf" target="_blank" rel="noopener">Probabilistic Recognition of Almost Primes by Machine Learning</a>              <span class="detail"> first graduate research project</span>
-              </span>
+              <a href="r-Almost-Primes.pdf" target="_blank" rel="noopener">Probabilistic Recognition of Almost Primes by Machine Learning</a>
+              <span class="detail">First graduate research project</span>
+            </span>
           </li>
           <li>
             <span class="year">2026</span>
@@ -121,250 +122,6 @@
               PhD expected
               <span class="detail">University of Iowa, May 2028</span>
             </span>
-          </li>
-        </ul>
-      </section>
-
-      <!-- ═══════════════════════════════════════
-           RESEARCH — summary, full page at research.html
-      ═══════════════════════════════════════ -->
-      <section id="research-summary">
-        <p class="section-label">Research</p>
-        <div class="prose">
-          <p>
-            My current work is on log-correlated fields and Gaussian multiplicative chaos.
-          </p>
-          <p>
-            Before that, my first graduate project asked how much of an integer's multiplicative
-            structure machine learning can recover from congruence data alone. Less than the
-            training-scale accuracy suggested: removing small prime factors from training gave
-            null results.
-          </p>
-        </div>
-        <div class="related">
-          <span class="label">Read</span>
-          <a href="research.html">Full research page</a>
-          <a href="research.html#publications">Publications</a>
-        </div>
-      </section>
-
-      <!-- ═══════════════════════════════════════
-           PROJECTS — summary, full page at projects.html
-      ═══════════════════════════════════════ -->
-      <section id="projects-summary">
-        <p class="section-label">Independent Projects</p>
-        <ul class="pub-list">
-          <li>
-            <div>
-              <div class="pub-title">Options Pricing Engine</div>
-              <div class="pub-meta">Python, NumPy, SciPy, pytest</div>
-              <div class="pub-desc">
-                Five interoperable pricing engines for the same quantity, cross-validated against
-                each other and against published reference values.
-              </div>
-            </div>
-            <div class="pub-links">
-              <a class="pub-link" href="projects.html#options-pricing">Details</a>
-            </div>
-          </li>
-          <li>
-            <div>
-              <div class="pub-title">Equity Premium Forecasting</div>
-              <div class="pub-meta">R, time series, out-of-sample evaluation</div>
-              <div class="pub-desc">
-                Out-of-sample reproduction of Rapach, Strauss &amp; Zhou (2010), matching the
-                published table for 14 of 15 individual predictors.
-              </div>
-            </div>
-            <div class="pub-links">
-              <a class="pub-link" href="projects.html#equity-premium">Details</a>
-            </div>
-          </li>
-          <li>
-            <div>
-              <div class="pub-title">Volatility Surface Lab</div>
-              <div class="pub-meta">Python, NumPy, SciPy, pandas — in progress</div>
-              <div class="pub-desc">
-                Implied volatility surfaces from market option chains.
-              </div>
-            </div>
-            <div class="pub-links">
-              <a class="pub-link" href="projects.html#volatility-surface">Details</a>
-            </div>
-          </li>
-        </ul>
-        <div class="related">
-          <span class="label">Read</span>
-          <a href="projects.html">All projects</a>
-          <a href="https://github.com/lgomez010" target="_blank" rel="noopener noreferrer">GitHub</a>
-        </div>
-      </section>
-
-      <!-- ═══════════════════════════════════════
-           TEACHING — summary, full page at teaching.html
-      ═══════════════════════════════════════ -->
-      <section id="teaching-summary">
-        <p class="section-label">Teaching</p>
-        <div class="prose">
-          <p>
-            One year as instructor of record for College Algebra and two years leading discussion
-            sections for Quantitative Reasoning for Business and Calculus for the Biological
-            Sciences.
-          </p>
-        </div>
-        <ul class="pub-list">
-          <li>
-            <div>
-              <div class="pub-title">Teaching Philosophy</div>
-              <div class="pub-meta">Pedagogy reflection paper</div>
-            </div>
-            <div class="pub-links">
-              <a class="pub-link" href="Teaching Philosophy.pdf" target="_blank" rel="noopener">PDF</a>
-            </div>
-          </li>
-          <li>
-            <div>
-              <div class="pub-title">MATH 1350 problem-based worksheet</div>
-              <div class="pub-meta">Quantitative Reasoning for Business — sample</div>
-            </div>
-            <div class="pub-links">
-              <a class="pub-link" href="teaching/worksheet 3B.pdf" target="_blank" rel="noopener">PDF</a>
-            </div>
-          </li>
-          <li>
-            <div>
-              <div class="pub-title">The Königsberg Bridge Problem</div>
-              <div class="pub-meta">Teaching and Learning Clinic; Beamer / LaTeX</div>
-            </div>
-            <div class="pub-links">
-              <a class="pub-link" href="TLC_slides.pdf" target="_blank" rel="noopener">Slides</a>
-            </div>
-          </li>
-        </ul>
-        <div class="related">
-          <span class="label">Read</span>
-          <a href="teaching.html">Teaching: experience, materials, and credentials</a>
-        </div>
-      </section>
-
-      <!-- ═══════════════════════════════════════
-           CERTIFICATIONS & AWARDS
-      ═══════════════════════════════════════ -->
-      <section id="certifications">
-        <p class="section-label">Certifications/Awards</p>
-
-        <h3 class="pub-group-heading">Fellowships &amp; Awards</h3>
-        <ul class="pub-list">
-          <li>
-            <div>
-              <div class="pub-title">Graduate Assistance in Areas of National Need (GAANN) Fellowship</div>
-              <div class="pub-meta">U.S. Department of Education (Fall 2026 – Spring 2027)</div>
-            </div>
-          </li>
-          <li>
-            <div>
-              <div class="pub-title">Kleinfeld Endowment Award</div>
-              <div class="pub-meta">University of Iowa — Fall 2023</div>
-            </div>
-          </li>
-        </ul>
-
-        <h3 class="pub-group-heading">Quantitative Finance</h3>
-        <ul class="pub-list">
-          <li>
-            <div>
-              <div class="pub-title">Bloomberg Finance Fundamentals</div>
-              <div class="pub-meta">Bloomberg</div>
-            </div>
-          </li>
-          <li>
-            <div>
-              <div class="pub-title">GARCH Models in Python</div>
-              <div class="pub-meta">DataCamp</div>
-            </div>
-            <div class="pub-links">
-              <a class="pub-link" href="certificates/garch-models-python.pdf" target="_blank" rel="noopener">PDF</a>
-            </div>
-          </li>
-          <li>
-            <div>
-              <div class="pub-title">Quantitative Risk Management in Python</div>
-              <div class="pub-meta">DataCamp</div>
-            </div>
-            <div class="pub-links">
-              <a class="pub-link" href="certificates/quantitative-risk-management-python.pdf" target="_blank" rel="noopener">PDF</a>
-            </div>
-          </li>
-          <li>
-            <div>
-              <div class="pub-title">Introduction to Portfolio Management in Python</div>
-              <div class="pub-meta">DataCamp</div>
-            </div>
-            <div class="pub-links">
-              <a class="pub-link" href="certificates/intro-portfolio-management-python.pdf" target="_blank" rel="noopener">PDF</a>
-            </div>
-          </li>
-        </ul>
-
-        <h3 class="pub-group-heading">Data &amp; Machine Learning</h3>
-        <ul class="pub-list">
-          <li>
-            <div>
-              <div class="pub-title">Supervised Learning with scikit-learn</div>
-              <div class="pub-meta">DataCamp</div>
-            </div>
-            <div class="pub-links">
-              <a class="pub-link" href="certificates/supervised-learning-sklearn.pdf" target="_blank" rel="noopener">PDF</a>
-            </div>
-          </li>
-          <li>
-            <div>
-              <div class="pub-title">Unsupervised Learning in Python</div>
-              <div class="pub-meta">DataCamp</div>
-            </div>
-            <div class="pub-links">
-              <a class="pub-link" href="certificates/unsupervised-learning-python.pdf" target="_blank" rel="noopener">PDF</a>
-            </div>
-          </li>
-          <li>
-            <div>
-              <div class="pub-title">Data Manipulation with Pandas</div>
-              <div class="pub-meta">DataCamp</div>
-            </div>
-            <div class="pub-links">
-              <a class="pub-link" href="certificates/data-manipulation-pandas.pdf" target="_blank" rel="noopener">PDF</a>
-            </div>
-          </li>
-          <li>
-            <div>
-              <div class="pub-title">Introduction to Importing Data in Python</div>
-              <div class="pub-meta">DataCamp</div>
-            </div>
-            <div class="pub-links">
-              <a class="pub-link" href="certificates/intro-importing-data-python.pdf" target="_blank" rel="noopener">PDF</a>
-            </div>
-          </li>
-        </ul>
-
-        <h3 class="pub-group-heading">Teaching</h3>
-        <ul class="pub-list">
-          <li>
-            <div>
-              <div class="pub-title">Graduate Certificate in College Teaching</div>
-              <div class="pub-meta">Graduate College, University of Iowa</div>
-            </div>
-          </li>
-          <li>
-            <div>
-              <div class="pub-title">CIRTL Practitioner Level</div>
-              <div class="pub-meta">Center for the Integration of Research, Teaching and Learning</div>
-            </div>
-          </li>
-          <li>
-            <div>
-              <div class="pub-title">University of Iowa Bridge Program</div>
-              <div class="pub-meta">Leadership program, University of Iowa</div>
-            </div>
           </li>
         </ul>
       </section>
