@@ -75,32 +75,26 @@
       <section id="almost-primes">
         <p class="section-label">First Graduate Project</p>
 
-        <div class="prose">
-          <h3>What machine learning can recover from congruence data alone</h3>
-          <p>
-            My first graduate research project asked how much of an integer's multiplicative
-            structure machine learning models can recover from congruence data alone, without
-            factorization. With Yangbo Ye I trained random forest and logistic regression
-            classifiers to pick out <em>r</em>-almost primes — integers with exactly <em>r</em>
-            prime factors counted with multiplicity — for <em>r</em> = 2 through 8. We trained near
-            2<sup>44</sup> using integer-vector encodings, then tested without retraining near
-            2<sup>176</sup>, running the pipeline in PySpark on the university's Argon advanced
-            computing cluster.
-          </p>
-          <p>
-            Random forests beat the baseline at the training scale for every <em>r</em>, but only
-            <em>r</em> = 2 and <em>r</em> = 3 survived the jump in scale. Removing small prime
-            factors from the training set and repeating the experiment gave null results, which
-            implies the classifiers were finding divisibility by small primes rather than
-            multiplicative structure.
-          </p>
-        </div>
-
-        <div class="related">
-          <span class="label">Documents</span>
-          <a href="r-Almost-Primes.pdf" target="_blank" rel="noopener">Paper (PDF)</a>
-          <a href="r-Almost-Primes-appendix.pdf" target="_blank" rel="noopener">Appendix (PDF)</a>
-        </div>
+        <ul class="pub-list">
+          <li>
+            <div>
+              <div class="pub-title">Probabilistic Recognition of Almost Primes by Machine Learning</div>
+              <div class="pub-meta">With Y. Ye. </div>
+              <div class="pub-desc">
+                Extending earlier semiprime-detection work with K. H. Wang and Y. Ye to seven
+                <em>r</em>-almost prime detection problems (<em>r</em> = 2, …, 8) under the natural
+                distribution, benchmarking random forests against logistic regression using
+                integer-vector encodings, generated and trained with PySpark on the Argon HPC
+                cluster at scales from 2<sup>44</sup> to 2<sup>176</sup>. Feature attribution
+                localizes the signal in divisibility by small primes.
+              </div>
+            </div>
+            <div class="pub-links">
+              <a class="pub-link" href="r-Almost-Primes.pdf" target="_blank" rel="noopener">PDF</a>
+              <a class="pub-link" href="r-Almost-Primes-appendix.pdf" target="_blank" rel="noopener">Appendix</a>
+            </div>
+          </li>
+        </ul>
       </section>
 
       <!-- ═══════════════════════════════════════
@@ -150,20 +144,8 @@
         <ul class="pub-list">
           <li>
             <div>
-              <div class="pub-title">Probabilistic Recognition of Almost Primes by Machine Learning</div>
-              <div class="pub-meta">With Y. Ye. Working paper, 2026</div>
-              <div class="pub-desc">
-                Extending earlier semiprime-detection work with K. H. Wang and Y. Ye to seven
-                <em>r</em>-almost prime detection problems (<em>r</em> = 2, …, 8) under the natural
-                distribution, benchmarking random forests against logistic regression using
-                integer-vector encodings, generated and trained with PySpark on the Argon HPC
-                cluster at scales from 2<sup>44</sup> to 2<sup>176</sup>. Feature attribution
-                localizes the signal in divisibility by small primes.
-              </div>
-            </div>
-            <div class="pub-links">
-              <a class="pub-link" href="r-Almost-Primes.pdf" target="_blank" rel="noopener">PDF</a>
-              <a class="pub-link" href="r-Almost-Primes-appendix.pdf" target="_blank" rel="noopener">Appendix</a>
+              <div class="pub-title">Mixed Fluctuations of Dedekind Zeta Functions</div>
+              <div class="pub-meta">In preparation, 2026</div>
             </div>
           </li>
         </ul>
